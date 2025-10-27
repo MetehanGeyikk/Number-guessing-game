@@ -17,3 +17,6 @@ while True:
     if con != "y":
         print("Goodbye!")
         break
+    else:
+        x = random.randint(1,100)
+        continue
